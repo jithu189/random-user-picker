@@ -1,0 +1,45 @@
+<div class="bg-gradient d-flex align-items-center justify-content-center min-vh-100">
+
+  @if(istrue){
+  <div class="card border-0 shadow-lg text-center p-4 rounded-4" style="width: 380px;">
+    
+    <h1 class="fw-bold text-primary mb-3">
+      {{userName.first}}
+    </h1>
+
+    <img 
+      [src]="image"
+      class="rounded-circle shadow mb-4"
+      style="width:150px;height:150px;object-fit:cover;"
+      alt="user">
+
+    <button 
+      class="btn btn-primary btn-lg rounded-pill shadow-sm"
+      (click)="btnclick()">
+      Next →
+    </button>
+
+  </div>
+  }
+
+  @else {
+  <div class="card border-0 shadow-lg text-center p-4 rounded-4 bg-dark text-white" style="width: 380px;">
+    
+    <img 
+      src="https://media.tenor.com/2roX3uxz_68AAAAC/tap-here.gif"
+      class="mb-4 rounded-3"
+      style="width:180px;margin:auto;"
+      alt="click gif">
+
+    <h4 class="mb-3 fw-light">Ready to explore?</h4>
+
+    <button 
+      class="btn btn-light btn-lg rounded-pill shadow"
+      (click)="btnclick()">
+      Click Here
+    </button>
+
+  </div>
+  }
+
+</div>

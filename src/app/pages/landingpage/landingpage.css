@@ -1,0 +1,24 @@
+.bg-gradient{
+    background: linear-gradient(135deg, #04223c, #00f2fe);
+}
+
+/* Smooth hover animation */
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+/* Button hover */
+.btn{
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
+.bn{
+  background:linear-gradient(red,blue);
+}
